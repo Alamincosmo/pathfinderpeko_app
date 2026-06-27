@@ -1,0 +1,15 @@
+{
+  "matchmakingPartitioning": true,
+  "singleDocumentLeagueDesign": true,
+  "shipUrlUpgradeSquadDoc": true,
+  "shipUrlUpgradeLeagueDoc": true,
+  "squadLifetimeXpSyncInLeagueDoc": false,
+  "bugsDetected": [
+    {
+      "type": "SYNC_BUG",
+      "description": "The Cloud Function onSquadUpdate fails to propagate the new totalLifetimeXP to the league document squads entry map when a squad's ship is upgraded.",
+      "squadDocXp": 5000,
+      "leagueDocXp": 0
+    }
+  ]
+}

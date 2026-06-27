@@ -1,0 +1,18 @@
+{
+  "score": 5,
+  "summary": "The rules are robustly implemented. The squads update rule enforces size constraints (<= 5) and controls member additions. The leagues update rule restricts user updates only to their own squad's entry or if they do not yet have a squad (matchmaking/join transactions).",
+  "findings": [
+    {
+      "check": "Storage Abuse / Squad Member Limit",
+      "severity": "minor",
+      "issue": "None. Enforced squad size limit (memberUids.size() <= 5) in update rules.",
+      "recommendation": "Implemented as required."
+    },
+    {
+      "check": "Field-Level vs. Identity-Level Security / League Clobbering",
+      "severity": "minor",
+      "issue": "None. Restricted leagues update to only affect the authenticated user's squadId entry in the squads map or allow matchmaking/join transaction.",
+      "recommendation": "Implemented as required."
+    }
+  ]
+}

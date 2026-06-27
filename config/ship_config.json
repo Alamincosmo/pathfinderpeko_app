@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "ships": [
+    {
+      "level": 1,
+      "name": "ডিঙি নৌকা",
+      "needXP": 0,
+      "assetKey": "ship_d"
+    },
+    {
+      "level": 2,
+      "name": "পালতোলা নৌকা",
+      "needXP": 2000,
+      "assetKey": "ship_c"
+    },
+    {
+      "level": 3,
+      "name": "যাত্রীবাহী নৌকা",
+      "needXP": 6000,
+      "assetKey": "ship_b"
+    },
+    {
+      "level": 4,
+      "name": "রণতরী",
+      "needXP": 12000,
+      "assetKey": "ship_a"
+    },
+    {
+      "level": 5,
+      "name": "কিংবদন্তি জাহাজ",
+      "needXP": 25000,
+      "assetKey": "ship_s"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "project_info": {
+    "project_number": "892498738723",
+    "project_id": "pathfinderultrax",
+    "storage_bucket": "pathfinderultrax.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892498738723:android:07d3c26056d35275e5fb96",
+        "android_client_info": {
+          "package_name": "com.example.pathfinder"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "892498738723-l65m5ov30hh009nlk7c8g2pk2ln90r0s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlX0hRL1trIZKZR79RTFdc_4sXp_E6Krw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "892498738723-l65m5ov30hh009nlk7c8g2pk2ln90r0s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892498738723:android:b57a48af26aa80c8e5fb96",
+        "android_client_info": {
+          "package_name": "com.pathfinderpeko.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "892498738723-cfa4783oiiqoqr1gu7bbotkn0m9ma547.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pathfinderpeko.app",
+            "certificate_hash": "36e172591c2be6451e54a74aa41992b11b80e822"
+          }
+        },
+        {
+          "client_id": "892498738723-o4cgqarhuan8ma9rusb940tkr3qkpmf6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pathfinderpeko.app",
+            "certificate_hash": "0c6f68dfc7c062877d7272c0022f805470da011a"
+          }
+        },
+        {
+          "client_id": "892498738723-l65m5ov30hh009nlk7c8g2pk2ln90r0s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlX0hRL1trIZKZR79RTFdc_4sXp_E6Krw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "892498738723-l65m5ov30hh009nlk7c8g2pk2ln90r0s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
